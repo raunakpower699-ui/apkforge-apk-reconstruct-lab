@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="charcoal">#FF17171A</color>
+    <color name="warm_off_white">#FFF4EFE7</color>
+    <color name="muted_amber">#FFC8791F</color>
+    <color name="success_green">#FF3F7F5B</color>
+    <color name="error_red">#FFB03A2E</color>
+    <color name="ic_launcher_background">#FF17171A</color>
+</resources>

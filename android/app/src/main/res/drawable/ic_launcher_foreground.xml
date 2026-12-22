@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A bracket-and-cube mark: lab tool, not a generic app glyph. -->
+    <path
+        android:fillColor="#C8791F"
+        android:pathData="M30,32 L22,32 L22,76 L30,76 L30,70 L28,70 L28,38 L30,38 Z" />
+    <path
+        android:fillColor="#C8791F"
+        android:pathData="M78,32 L86,32 L86,76 L78,76 L78,70 L80,70 L80,38 L78,38 Z" />
+    <path
+        android:fillColor="#F4EFE7"
+        android:pathData="M54,34 L74,45 L74,63 L54,74 L34,63 L34,45 Z M54,41 L40,49 L40,59 L54,67 L68,59 L68,49 Z" />
+</vector>

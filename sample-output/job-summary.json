@@ -1,0 +1,172 @@
+{
+  "id": "6c15a6430d704a58869d39ca316aeed7",
+  "status": "PARTIAL",
+  "package_name": "com.politedroid",
+  "version_name": "1.3",
+  "apk_filename": "com.politedroid_4.apk",
+  "apk_size": 18489,
+  "reconstructed_size": 36154,
+  "recovered_source_files": 10,
+  "recovered_resource_files": 5,
+  "native_libraries": 0,
+  "warnings": 5,
+  "errors": 0,
+  "rebuild_status": "NOT_ATTEMPTED",
+  "download_available": true,
+  "summary": {
+    "report_version": "1.0",
+    "generator": "APK Reconstruct Lab",
+    "job_id": "6c15a6430d704a58869d39ca316aeed7",
+    "status": "PARTIAL",
+    "apk": {
+      "filename": "assembled.apk",
+      "size_bytes": 18489,
+      "sha256": "c809bdff83715fbf919f3840ee09869b038e209378b906e135ee40d3f0e1f075",
+      "entry_count": 11,
+      "uncompressed_bytes": 27861
+    },
+    "application": {
+      "package_name": "com.politedroid",
+      "version_name": "1.3",
+      "version_code": 4,
+      "min_sdk": 3,
+      "target_sdk": null,
+      "label": "Polite Droid"
+    },
+    "processing": {
+      "started_at": "2026-12-22T15:01:06.770895+00:00",
+      "completed_at": "2026-12-22T15:01:06.837673+00:00",
+      "duration_seconds": 0.067
+    },
+    "tool_versions": {},
+    "toolchain": {
+      "detected": {
+        "tools": [
+          {
+            "name": "jadx",
+            "configured": false,
+            "path": null,
+            "available": false,
+            "version": null,
+            "note": "Not installed on this host. Source-level reconstruction falls back to the internal DEX signature extractor."
+          },
+          {
+            "name": "apktool",
+            "configured": false,
+            "path": null,
+            "available": false,
+            "version": null,
+            "note": "Not installed on this host. Source-level reconstruction falls back to the internal DEX signature extractor."
+          },
+          {
+            "name": "baksmali",
+            "configured": false,
+            "path": null,
+            "available": false,
+            "version": null,
+            "note": "Not installed on this host. Source-level reconstruction falls back to the internal DEX signature extractor."
+          },
+          {
+            "name": "gradle",
+            "configured": false,
+            "path": null,
+            "available": false,
+            "version": null,
+            "note": "Not installed on this host. Source-level reconstruction falls back to the internal DEX signature extractor."
+          },
+          {
+            "name": "java",
+            "configured": false,
+            "path": null,
+            "available": false,
+            "version": null,
+            "note": "Not installed on this host. Source-level reconstruction falls back to the internal DEX signature extractor."
+          }
+        ],
+        "warnings": [
+          "jadx not found: Java source bodies cannot be recovered, only signatures.",
+          "apktool not found: resource decoding uses the internal AXML/ARSC decoder."
+        ]
+      },
+      "runs": [
+        {
+          "tool": "jadx",
+          "ok": false,
+          "exit_code": null,
+          "duration_s": 0.0,
+          "output_files": 0,
+          "error_code": "TOOL_MISSING",
+          "message": "jadx is not installed on this host.",
+          "stdout_tail": "",
+          "stderr_tail": ""
+        },
+        {
+          "tool": "apktool",
+          "ok": false,
+          "exit_code": null,
+          "duration_s": 0.0,
+          "output_files": 0,
+          "error_code": "TOOL_MISSING",
+          "message": "apktool is not installed on this host.",
+          "stdout_tail": "",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "counts": {
+      "dex_files": 1,
+      "dex_classes": 10,
+      "dex_methods": 34,
+      "native_libraries": 0,
+      "abis": [],
+      "resource_files": 5,
+      "value_resources": 14,
+      "assets": 0,
+      "recovered_source_files": 10,
+      "recovered_resource_files": 5,
+      "decoded_binary_xml": 2,
+      "total_generated_files": 40
+    },
+    "signing": {
+      "schemes": [
+        "v1"
+      ],
+      "signature_files": [
+        "META-INF/RELEASE.RSA"
+      ],
+      "certificates": [
+        {
+          "source": "META-INF/RELEASE.RSA",
+          "subject": "CN=Hans-Christoph Steiner,OU=Unknown,O=Guardian Project,L=Brooklyn,ST=NY,C=US",
+          "issuer": "CN=Hans-Christoph Steiner,OU=Unknown,O=Guardian Project,L=Brooklyn,ST=NY,C=US",
+          "serial": "292ed29e",
+          "not_before": "2014-06-23T16:32:12+00:00",
+          "not_after": "2041-11-08T16:32:12+00:00",
+          "signature_algorithm": "sha256WithRSAEncryption",
+          "public_key_algorithm": "RSA",
+          "public_key_bits": 4096,
+          "sha256_fingerprint": "32A23624C201B949F085996BA5ED53D40F703ACA4989476949CAE891022E0ED6",
+          "sha1_fingerprint": "3CA38C7EDBD44522F4A19086DD20E012C0D8787D",
+          "is_self_signed": true,
+          "parse_error": null
+        }
+      ],
+      "warnings": []
+    },
+    "dependencies": [],
+    "unrecoverable": [],
+    "warnings": [
+      "jadx not found: Java source bodies cannot be recovered, only signatures.",
+      "apktool not found: resource decoding uses the internal AXML/ARSC decoder.",
+      "jadx not installed: falling back to signature-level reconstruction",
+      "apktool not installed: resource decoding uses the internal decoder",
+      "no decompiler engine available: method bodies are not recoverable"
+    ],
+    "errors": [],
+    "rebuild": {
+      "status": "NOT_ATTEMPTED",
+      "detail": "gradle not installed on the processing host."
+    },
+    "disclaimer": "Reconstructed Android Project. Files were recovered from the compiled APK; this is not the original developer source code and byte-for-byte identity with it is not guaranteed."
+  }
+}

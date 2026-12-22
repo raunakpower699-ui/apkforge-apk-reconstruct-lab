@@ -1,0 +1,62 @@
+[
+  {
+    "name": "analysis",
+    "path": "analysis",
+    "type": "dir",
+    "size": 0
+  },
+  {
+    "name": "app",
+    "path": "app",
+    "type": "dir",
+    "size": 0
+  },
+  {
+    "name": "extracted",
+    "path": "extracted",
+    "type": "dir",
+    "size": 0
+  },
+  {
+    "name": "resources",
+    "path": "resources",
+    "type": "dir",
+    "size": 0
+  },
+  {
+    "name": "build.gradle",
+    "path": "build.gradle",
+    "type": "file",
+    "size": 182
+  },
+  {
+    "name": "checksums.sha256",
+    "path": "checksums.sha256",
+    "type": "file",
+    "size": 4525
+  },
+  {
+    "name": "gradle.properties",
+    "path": "gradle.properties",
+    "type": "file",
+    "size": 54
+  },
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "type": "file",
+    "size": 1585
+  },
+  {
+    "name": "reconstruction-report.json",
+    "path": "reconstruction-report.json",
+    "type": "file",
+    "size": 5049
+  },
+  {
+    "name": "settings.gradle",
+    "path": "settings.gradle",
+    "type": "file",
+    "size": 273
+  }
+]

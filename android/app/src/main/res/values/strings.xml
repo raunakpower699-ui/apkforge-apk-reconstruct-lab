@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APK Reconstruct Lab</string>
+    <string name="home_subtitle">Analyze APKs. Reconstruct recoverable project structure. Export ZIP.</string>
+    <string name="select_apk">Select APK</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_uploads">Uploads</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_settings">Settings</string>
+    <string name="status_backend">Backend</string>
+    <string name="status_storage">Storage</string>
+    <string name="status_queue">Queue</string>
+    <string name="connected">Connected</string>
+    <string name="offline">Offline</string>
+    <string name="storage_available">Available</string>
+    <string name="storage_low">Low</string>
+    <string name="queue_idle">Idle</string>
+    <string name="queue_processing">Processing</string>
+    <string name="start_upload">Start upload</string>
+    <string name="pause_upload">Pause upload</string>
+    <string name="resume_upload">Resume upload</string>
+    <string name="download_zip">Download ZIP</string>
+    <string name="view_log">View log</string>
+    <string name="view_report">View report</string>
+    <string name="view_file_tree">View file tree</string>
+    <string name="reconstruction_complete">Reconstruction complete</string>
+    <string name="reconstruction_notice">Output is a reconstruction recovered from a compiled APK, not the original developer source.</string>
+    <string name="processing">Processing…</string>
+    <string name="download_verified">Download verified</string>
+    <string name="checksum_failed">Checksum failed</string>
+    <string name="delete_job">Delete job</string>
+    <string name="retry_job">Retry job</string>
+    <string name="empty_state">Nothing here yet.</string>
+</resources>
